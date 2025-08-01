@@ -1,0 +1,2 @@
+PyMuPDF==1.23.4
+ebooklib==0.17.1
